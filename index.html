@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>写给你的第 1 封情书</title>
+    <meta name="description" content="一个温柔、浪漫、可交互的中文表白网站。" />
+    <meta name="theme-color" content="#fff3f6" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas class="heart-field" aria-hidden="true"></canvas>
+    <audio id="bg-music" preload="auto" loop></audio>
+
+    <header class="floating-nav">
+      <a class="brand" href="#top" aria-label="回到首页">
+        <span>Love</span>
+        <strong>只给你看哦</strong>
+      </a>
+      <nav aria-label="页面导航">
+        <a href="#letter">情书</a>
+        <a href="#moments">瞬间</a>
+        <a href="#promise">约定</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <section class="hero">
+        <div class="hero-media" aria-hidden="true">
+          <img src="assets/love-night.png" alt="" />
+        </div>
+
+        <div class="hero-copy" data-reveal>
+          <span class="eyebrow">For the one I adore</span>
+          <h1>我把星光、心跳和所有温柔，都悄悄写给你。</h1>
+          <p>
+            这是一个可以慢慢读的告白网页。每一句中文都属于我专属于你的温柔。
+          </p>
+          <div class="hero-actions">
+            <a class="primary-button" href="#letter">
+              <span>打开这封信</span>
+              <span aria-hidden="true">♡</span>
+            </a>
+            <button class="ghost-button" type="button" data-confetti>撒一场心动</button>
+          </div>
+        </div>
+
+        <div class="count-card" data-reveal>
+          <span>我们已经相遇</span>
+          <strong data-days>1380</strong>
+          <small>天</small>
+        </div>
+      </section>
+
+      <section class="letter-section" id="letter">
+        <div class="section-title" data-reveal>
+          <span class="eyebrow">Love Letter</span>
+          <h2>可爱的Mr.黄：</h2>
+        </div>
+
+        <article class="letter-shell" data-reveal>
+          <div class="letter-paper">
+            <p>
+              如果喜欢可以有形状，我想它大概是一盏晚归时仍然亮着的灯，是人群里第一眼就想找你的习惯，
+              是每次听见好笑的事，都想立刻讲给你的冲动。
+            </p>
+            <p>
+              我不擅长把心事说得惊天动地，所以把它们放进这个小小的网站：每一颗飘过的心，
+              每一次柔软的出现，都在认真地说同一句话。
+            </p>
+            <p class="signature">我喜欢你，今天也是，以后也是。</p>
+          </div>
+        </article>
+      </section>
+
+      <section class="moments-section" id="moments">
+        <div class="section-title" data-reveal>
+          <span class="eyebrow">Tiny Moments</span>
+          <h2>那些让我确定喜欢你的瞬间。</h2>
+        </div>
+
+        <div class="moment-grid">
+          <article class="moment-card" data-reveal>
+            <span>01</span>
+            <h3>第一次认真看向你</h3>
+            <p>世界像被调低了音量，只剩你眼里的光很清楚。</p>
+          </article>
+          <article class="moment-card warm" data-reveal>
+            <span>02</span>
+            <h3>一起走过普通的路</h3>
+            <p>路灯、晚风、便利店，都因为你变得像电影。</p>
+          </article>
+          <article class="moment-card deep" data-reveal>
+            <span>03</span>
+            <h3>想把未来也说给你听</h3>
+            <p>不是宏大的承诺，是每天多一点靠近、多一点认真。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="notes-section" aria-label="三张藏起来的小纸条">
+        <div class="section-title" data-reveal>
+          <span class="eyebrow">Hidden Notes</span>
+          <h2>我还藏了三张小纸条。</h2>
+        </div>
+
+        <div class="note-gallery">
+          <figure class="note-card" data-reveal>
+            <img src="assets/第一封.png" alt="星空下的情书信封插画" />
+            <figcaption>第一封：星光替我说喜欢。</figcaption>
+          </figure>
+          <figure class="note-card" data-reveal>
+            <img src="assets/love-note-one.png" alt="玫瑰花瓣与相册插画" />
+            <figcaption>第二封：今天的喜欢折成心。</figcaption>
+          </figure>
+          <figure class="note-card" data-reveal>
+            <img src="assets/love-note-two.png" alt="月光桥边纸灯插画" />
+            <figcaption>第三封：明天的约定放进口袋。</figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <section class="promise-section" id="promise">
+        <div class="proposal-card" data-reveal>
+          <span class="eyebrow">A small question</span>
+          <h2>我可以陪你去远方，你能否带我去流浪？</h2>
+          <p>
+            只要你愿意，我会把每一天都过成认真喜欢你的证据。
+          </p>
+          <div class="proposal-actions">
+            <button class="primary-button" type="button" data-yes>
+              <span>我愿意</span>
+              <span aria-hidden="true">♡</span>
+            </button>
+            <button class="ghost-button shy-button" type="button" data-shy>再靠近一点</button>
+          </div>
+          <p class="answer" data-answer aria-live="polite"></p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>Made with love, stars, and a very brave heart.</span>
+      <a href="#top">回到星光里</a>
+    </footer>
+
+    <button class="music-toggle" type="button" data-music-toggle aria-label="播放背景音乐" aria-pressed="false">
+      <span data-music-icon aria-hidden="true">♪</span>
+      <small data-music-text>音乐</small>
+    </button>
+
+    <script src="script.js"></script>
+  </body>
+</html>
